@@ -22,12 +22,12 @@
     "deploy": "npm run build && wrangler deploy --x-new-config"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.7",
-    "astro": "^7.4.12"
+    "@astrojs/cloudflare": "^14.4.9",
+    "astro": "^7.4.13"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.7",
-    "@cloudflare/config": "^0.32.0",
+    "@biomejs/biome": "2.6.9",
+    "@cloudflare/config": "^0.32.1",
     "ajv": "^8.20.0",
     "json-schema-to-typescript": "^16.0.0",
     "typescript": "^7.0.2",
